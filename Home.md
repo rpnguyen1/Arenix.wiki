@@ -1,4 +1,7 @@
 Welcome to the arenix wiki!
 
-## About Arenix
+## About
+Arenix 
+
+
 Coming soon!
